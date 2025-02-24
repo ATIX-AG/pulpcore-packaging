@@ -6,7 +6,7 @@
 %global src_name pulp_deb
 
 Name:           python-%{pypi_name}
-Version:        3.5.0
+Version:        3.5.1
 Release:        1%{?dist}
 Summary:        pulp-deb plugin for the Pulp Project
 
@@ -69,6 +69,9 @@ set -ex
 %{python3_sitelib}/pulp_deb-%{version}.dist-info/
 
 %changelog
+* Mon Feb 24 2025 Foreman Packaging Automation <packaging@theforeman.org> - 3.5.1-1
+- Update to 3.5.1
+
 * Tue Jan 28 2025 Foreman Packaging Automation <packaging@theforeman.org> - 3.5.0-1
 - Update to 3.5.0
 
